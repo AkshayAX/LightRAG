@@ -1,6 +1,11 @@
 import setuptools
 from pathlib import Path
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 # Reading the long description from README.md
 def read_long_description():

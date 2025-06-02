@@ -37,8 +37,6 @@ temp/
 
 # IDE / Editor Files
 .idea/
-.vscode/
-.vscode/settings.json
 
 # Framework-specific files
 local_neo4jWorkDir/
@@ -70,3 +68,5 @@ test_*
 
 # Cline files
 memory-bank/
+config.bat
+node_modules
